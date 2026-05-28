@@ -1,4 +1,4 @@
-# AI Work Memory Engine
+# Enterprise Semantic Retrieval System (AI Work Memory Engine)
 
 An AI-powered long-term memory and contextual intelligence engine designed to transform fragmented conversations, documents, tasks, and workflows into a persistent, searchable, and actionable knowledge system.
 
