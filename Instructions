@@ -1,0 +1,136 @@
+
+# 🚀 AI Work Memory Engine — Setup & Run Guide
+
+This project is a FastAPI-based AI memory system using **ChromaDB (vector database)** and **SentenceTransformers** to enable semantic search over stored knowledge.
+
+---
+
+## 📦 1. Clone the Repository
+
+```bash
+git clone https://github.com/Mohnaa/Microsoft-Build-AI.git
+cd Microsoft-Build-AI
+```
+
+---
+
+## 🐍 2. Create Virtual Environment (Recommended)
+
+### macOS / Linux
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### Windows
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+---
+
+## 📥 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+If `requirements.txt` is missing:
+
+```bash
+pip install fastapi uvicorn chromadb sentence-transformers
+```
+
+---
+
+## 🧠 4. Run the Application
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Server will start at:
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+## 🌐 5. API Endpoints
+
+### 🏠 Home
+
+```
+GET /
+```
+
+Response:
+
+```json
+{
+  "message": "AI Work Memory Engine Running"
+}
+```
+
+---
+
+### 🔍 Semantic Memory Search
+
+```
+GET /search-memory?query=YOUR_QUERY&k=5
+```
+
+Example:
+
+```
+http://127.0.0.1:8000/search-memory?query=AI knowledge graph&k=5
+```
+
+Returns most relevant stored memories using vector similarity search.
+
+---
+
+## 📚 6. API Documentation (Auto-generated)
+
+```
+http://127.0.0.1:8000/docs
+```
+
+(Open in browser to test APIs visually)
+
+---
+
+## 🧠 7. How It Works (System Flow)
+
+User Query → SentenceTransformer Embedding → ChromaDB Vector Search → Top-K Relevant Memories → Response
+
+---
+
+## 📦 8. Project Structure
+
+```
+app/
+ ├── main.py
+ ├── database.py
+ ├── search.py
+
+vector_store.py
+chroma_db/ (auto-generated)
+requirements.txt
+README.md
+```
+
+---
+
+## 🚀 9. Key Features
+
+* ⚡ Fast semantic search using embeddings
+* 🧠 AI-powered memory retrieval system
+* 💾 Persistent vector database (ChromaDB)
+* 🔍 Scalable knowledge graph foundation
+* 🧩 Ready for LLM / RAG integration
+
